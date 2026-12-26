@@ -5,7 +5,7 @@ export default defineConfig({
   worker: {
     name: "piik-worker",
     domains: ["piik.chius.dev"],
-    workersDev: true,
+    workersDev: false,
     compatibilityDate: "2026-10-25",
     compatibilityFlags: ["nodejs_compat"],
     entrypoint,
