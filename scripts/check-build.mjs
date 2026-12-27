@@ -1,7 +1,7 @@
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 
-const publicRoot = ".cloudflare/output/v0/workers/default/assets";
+const publicRoot = ".cloudflare/output/v1/workers/default/assets";
 const secrets = [];
 try {
   const local = await readFile(".dev.vars", "utf8");
